@@ -29,7 +29,7 @@ backon             = "0.4.4"
 base58             = "0.2.0"
 base64             = { workspace = true }
 bech32             = "0.11.0"
-bytes              = { version = "1.10.1" }
+bytes              = { version = "1.11.1" }
 clap               = { workspace = true, features = ["derive", "env", "error-context"] }
 color-eyre         = { workspace = true, features = ["default"] }
 cometbft-rpc       = { workspace = true }
@@ -40,10 +40,10 @@ hex-literal        = { workspace = true }
 itertools          = { workspace = true }
 jsonrpsee          = { workspace = true, features = ["tracing", "ws-client", "http-client"] }
 lazy_static        = { workspace = true }
-lz4_flex           = "0.11.3"
+lz4_flex           = "0.11.6"
 prometheus         = { version = "0.13.4", features = ["process"] }
 reqwest            = { workspace = true, features = ["json", "blocking", "rustls-tls"] }
-ruint              = { version = "1.15.0", features = ["primitive-types", "num-bigint"] }
+ruint              = { version = "1.17.1", features = ["primitive-types", "num-bigint"] }
 serde              = { workspace = true, features = ["derive"] }
 serde-utils        = { workspace = true }
 serde_json         = { workspace = true }
