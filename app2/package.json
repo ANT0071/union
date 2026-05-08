@@ -37,7 +37,7 @@
     "@scure/base": "^1.2.4",
     "@supabase/supabase-js": "^2.49.4",
     "@sveltejs/adapter-static": "^3.0.8",
-    "@sveltejs/kit": "^2.21.3",
+    "@sveltejs/kit": "^2.57.1",
     "@sveltejs/vite-plugin-svelte": "^5.1.0",
     "@tailwindcss/vite": "^4.1.4",
     "@testing-library/jest-dom": "^6.6.3",
@@ -69,6 +69,6 @@
     "unified": "^11.0.5",
     "vfile": "^6.0.3",
     "viem": "^2.27.2",
-    "vite": "^6.3.1"
+    "vite": "^6.4.2"
   }
 }
